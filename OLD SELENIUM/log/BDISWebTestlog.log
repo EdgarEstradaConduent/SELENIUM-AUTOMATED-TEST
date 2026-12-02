@@ -1,0 +1,90 @@
+Chrome Open
+Input Username
+Input Password
+Login Button Clicked
+Login test Complete
+Document Query: Click link
+Document Query: Enter Shipment Number
+Document Query: Click Search Button
+Document Query: Check Search Result
+Document Query: Test Failed
+Error:java.lang.IndexOutOfBoundsException: Index: 1, Size: 1
+	at java.util.ArrayList.rangeCheck(Unknown Source)
+	at java.util.ArrayList.get(Unknown Source)
+	at BDISWeb.BDISWebTest.viewImage(BDISWebTest.java:228)
+	at BDISWeb.BDISWebTest.docQuery(BDISWebTest.java:180)
+	at BDISWeb.BDISWebTest.main(BDISWebTest.java:67)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.jdt.internal.jarinjarloader.JarRsrcLoader.main(JarRsrcLoader.java:61)
+
+Web Status: Clicked
+Web Status: Update
+Web Status: Test Complete
+Packet Print: Clicked
+Packet Print: Search
+Packet Print: Test Complete
+Document Type: Clicked
+Document Type: Package Clicked
+Document Type: Pagination Clicked
+Document Type: Edit Clicked
+Document Type: Update Clicked
+Document Type: Test Complete
+Upload Document: Clicked
+Upload Document: Select Package
+Upload Document: Click Ceate Document
+Upload Document: Test Complete
+User Admin: Clicked
+User Admin: Select User sirroom
+User Admin: Update password to Primus
+User Admin: Update Selected User Clicked
+User Admin: Test Complete
+Manipulate Image: Start Test
+Manipulate Image: Click Go to Pending Work
+Manipulate Image: Load Upload Window
+Enter File Path: Start entering file path
+Enter file path: delay done
+Enter File Path: Complete
+Manipulate Image: Click Select All Button
+Manipulate Image: Test Failed
+Error:org.openqa.selenium.TimeoutException: Expected condition failed: waiting for BDISWeb.BDISWebTest$1@7ec3394b (tried for 120 second(s) with 5000 milliseconds interval)
+	at org.openqa.selenium.support.ui.FluentWait.timeoutException(FluentWait.java:304)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+	at BDISWeb.BDISWebTest.fluentWait(BDISWebTest.java:524)
+	at BDISWeb.BDISWebTest.manipulateImg(BDISWebTest.java:470)
+	at BDISWeb.BDISWebTest.main(BDISWebTest.java:73)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.jdt.internal.jarinjarloader.JarRsrcLoader.main(JarRsrcLoader.java:61)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/form/div[3]/table/tbody/tr/td[2]/section/app-root/viewer/div[2]/div/jquery-viewer/div[1]/div[1]/div[3]/button"}
+  (Session info: chrome=130.0.6723.59)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: 'unknown', revision: 'unknown', time: 'unknown'
+System info: host: 'SUCIMPC-06', ip: '172.29.0.113', os.name: 'Windows Server 2019', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_411'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 130.0.6723.59, chrome: {chromedriverVersion: 129.0.6668.70 (df87d5cf12b1..., userDataDir: C:\Users\SU6DIS~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63483}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09d3afc4ba3a359c1fb4577bffe4e1be
+*** Element info: {Using=xpath, value=/html/body/form/div[3]/table/tbody/tr/td[2]/section/app-root/viewer/div[2]/div/jquery-viewer/div[1]/div[1]/div[3]/button}
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(Unknown Source)
+	at java.lang.reflect.Constructor.newInstance(Unknown Source)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at BDISWeb.BDISWebTest$1.apply(BDISWebTest.java:526)
+	at BDISWeb.BDISWebTest$1.apply(BDISWebTest.java:1)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	... 8 more
+
